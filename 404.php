@@ -1,0 +1,1 @@
+<?phpif ( ! defined( 'WPINC' ) ) { die('Restricted Area!'); }get_header(); ?>	<?php get_template_part( '_assets/parts/content', '404' ); ?><?php get_footer(); ?>
